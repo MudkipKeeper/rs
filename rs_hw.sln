@@ -1,0 +1,59 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "lab2", "lab2", "{5C42C7CA-ADAE-0159-8BF5-5EB6C7A325EF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "lab3", "lab3", "{87B7E9C9-4035-1DCE-E58D-63E422A029CF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocketTcpClient", "lab2\SocketTcpClient\SocketTcpClient.csproj", "{F7FA7332-B6FC-5C0B-E86E-A5AA81709C33}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocketTcpServer", "lab2\SocketTcpServer\SocketTcpServer.csproj", "{E6C0C21C-7142-7DB8-7EC0-709CBC8A4086}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocketTcpStupidClient", "lab2\SocketTcpStupidClient\SocketTcpStupidClient.csproj", "{EF106C49-FC66-B962-8FEC-429861B64267}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocketTcpClient", "lab3\SocketTcpClient\SocketTcpClient.csproj", "{E3B44EF7-A76A-9C6C-050F-9D0F2B8900F9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocketTcpServer", "lab3\SocketTcpServer\SocketTcpServer.csproj", "{CCDF71B9-07CD-B6F1-9CC9-8549139C28C8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F7FA7332-B6FC-5C0B-E86E-A5AA81709C33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7FA7332-B6FC-5C0B-E86E-A5AA81709C33}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7FA7332-B6FC-5C0B-E86E-A5AA81709C33}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7FA7332-B6FC-5C0B-E86E-A5AA81709C33}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E6C0C21C-7142-7DB8-7EC0-709CBC8A4086}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E6C0C21C-7142-7DB8-7EC0-709CBC8A4086}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E6C0C21C-7142-7DB8-7EC0-709CBC8A4086}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E6C0C21C-7142-7DB8-7EC0-709CBC8A4086}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF106C49-FC66-B962-8FEC-429861B64267}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF106C49-FC66-B962-8FEC-429861B64267}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF106C49-FC66-B962-8FEC-429861B64267}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF106C49-FC66-B962-8FEC-429861B64267}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E3B44EF7-A76A-9C6C-050F-9D0F2B8900F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E3B44EF7-A76A-9C6C-050F-9D0F2B8900F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E3B44EF7-A76A-9C6C-050F-9D0F2B8900F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E3B44EF7-A76A-9C6C-050F-9D0F2B8900F9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CCDF71B9-07CD-B6F1-9CC9-8549139C28C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CCDF71B9-07CD-B6F1-9CC9-8549139C28C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CCDF71B9-07CD-B6F1-9CC9-8549139C28C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CCDF71B9-07CD-B6F1-9CC9-8549139C28C8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F7FA7332-B6FC-5C0B-E86E-A5AA81709C33} = {5C42C7CA-ADAE-0159-8BF5-5EB6C7A325EF}
+		{E6C0C21C-7142-7DB8-7EC0-709CBC8A4086} = {5C42C7CA-ADAE-0159-8BF5-5EB6C7A325EF}
+		{EF106C49-FC66-B962-8FEC-429861B64267} = {5C42C7CA-ADAE-0159-8BF5-5EB6C7A325EF}
+		{E3B44EF7-A76A-9C6C-050F-9D0F2B8900F9} = {87B7E9C9-4035-1DCE-E58D-63E422A029CF}
+		{CCDF71B9-07CD-B6F1-9CC9-8549139C28C8} = {87B7E9C9-4035-1DCE-E58D-63E422A029CF}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {499A1A7F-36F5-4729-BD9E-96D0445A381F}
+	EndGlobalSection
+EndGlobal

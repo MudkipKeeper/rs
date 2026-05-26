@@ -1,0 +1,14 @@
+C:\Users\Egorgorgor\projects\rs_hw\lab3\SocketTcpClient\bin\Debug\net8.0\SocketTcpClient.exe
+C:\Users\Egorgorgor\projects\rs_hw\lab3\SocketTcpClient\bin\Debug\net8.0\SocketTcpClient.deps.json
+C:\Users\Egorgorgor\projects\rs_hw\lab3\SocketTcpClient\bin\Debug\net8.0\SocketTcpClient.runtimeconfig.json
+C:\Users\Egorgorgor\projects\rs_hw\lab3\SocketTcpClient\bin\Debug\net8.0\SocketTcpClient.dll
+C:\Users\Egorgorgor\projects\rs_hw\lab3\SocketTcpClient\bin\Debug\net8.0\SocketTcpClient.pdb
+C:\Users\Egorgorgor\projects\rs_hw\lab3\SocketTcpClient\obj\Debug\net8.0\SocketTcpClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Egorgorgor\projects\rs_hw\lab3\SocketTcpClient\obj\Debug\net8.0\SocketTcpClient.AssemblyInfoInputs.cache
+C:\Users\Egorgorgor\projects\rs_hw\lab3\SocketTcpClient\obj\Debug\net8.0\SocketTcpClient.AssemblyInfo.cs
+C:\Users\Egorgorgor\projects\rs_hw\lab3\SocketTcpClient\obj\Debug\net8.0\SocketTcpClient.csproj.CoreCompileInputs.cache
+C:\Users\Egorgorgor\projects\rs_hw\lab3\SocketTcpClient\obj\Debug\net8.0\SocketTcpClient.dll
+C:\Users\Egorgorgor\projects\rs_hw\lab3\SocketTcpClient\obj\Debug\net8.0\refint\SocketTcpClient.dll
+C:\Users\Egorgorgor\projects\rs_hw\lab3\SocketTcpClient\obj\Debug\net8.0\SocketTcpClient.pdb
+C:\Users\Egorgorgor\projects\rs_hw\lab3\SocketTcpClient\obj\Debug\net8.0\SocketTcpClient.genruntimeconfig.cache
+C:\Users\Egorgorgor\projects\rs_hw\lab3\SocketTcpClient\obj\Debug\net8.0\ref\SocketTcpClient.dll

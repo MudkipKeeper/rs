@@ -1,0 +1,14 @@
+C:\Users\Egorgorgor\projects\rs_hw\SocketTcpStupidClient\bin\Debug\net8.0\SocketTcpStupidClient.exe
+C:\Users\Egorgorgor\projects\rs_hw\SocketTcpStupidClient\bin\Debug\net8.0\SocketTcpStupidClient.deps.json
+C:\Users\Egorgorgor\projects\rs_hw\SocketTcpStupidClient\bin\Debug\net8.0\SocketTcpStupidClient.runtimeconfig.json
+C:\Users\Egorgorgor\projects\rs_hw\SocketTcpStupidClient\bin\Debug\net8.0\SocketTcpStupidClient.dll
+C:\Users\Egorgorgor\projects\rs_hw\SocketTcpStupidClient\bin\Debug\net8.0\SocketTcpStupidClient.pdb
+C:\Users\Egorgorgor\projects\rs_hw\SocketTcpStupidClient\obj\Debug\net8.0\SocketTcpStupidClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Egorgorgor\projects\rs_hw\SocketTcpStupidClient\obj\Debug\net8.0\SocketTcpStupidClient.AssemblyInfoInputs.cache
+C:\Users\Egorgorgor\projects\rs_hw\SocketTcpStupidClient\obj\Debug\net8.0\SocketTcpStupidClient.AssemblyInfo.cs
+C:\Users\Egorgorgor\projects\rs_hw\SocketTcpStupidClient\obj\Debug\net8.0\SocketTcpStupidClient.csproj.CoreCompileInputs.cache
+C:\Users\Egorgorgor\projects\rs_hw\SocketTcpStupidClient\obj\Debug\net8.0\SocketTcpStupidClient.dll
+C:\Users\Egorgorgor\projects\rs_hw\SocketTcpStupidClient\obj\Debug\net8.0\refint\SocketTcpStupidClient.dll
+C:\Users\Egorgorgor\projects\rs_hw\SocketTcpStupidClient\obj\Debug\net8.0\SocketTcpStupidClient.pdb
+C:\Users\Egorgorgor\projects\rs_hw\SocketTcpStupidClient\obj\Debug\net8.0\SocketTcpStupidClient.genruntimeconfig.cache
+C:\Users\Egorgorgor\projects\rs_hw\SocketTcpStupidClient\obj\Debug\net8.0\ref\SocketTcpStupidClient.dll
